@@ -1,16 +1,62 @@
-# React + Vite
+# React-проєкт з React Router та Material-UI
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Це навчальний проєкт, який демонструє інтеграцію сучасного **React Router v6** (`createBrowserRouter`) з бібліотекою компонентів **Material-UI (MUI)**.
 
-Currently, two official plugins are available:
+Основний функціонал включає навігаційне меню, створене за допомогою компонентів `<Menu>` та `<MenuItem>` з MUI, яке повністю підтримує клієнтську маршрутизацію React Router.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## Демо-версія
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Ви можете переглянути живу демо-версію цього проєкту, розгорнуту на Vercel:
 
-## Expanding the ESLint configuration
+homework-48-amber.vercel.app
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## Стек технологій
+
+* **React**
+* **Vite** (як збірник проєкту)
+* **React Router (`react-router-dom`)**: Для маршрутизації на стороні клієнта.
+* **Material-UI (`@mui/material`)**: Для компонентів інтерфейсу (кнопки, меню).
+* **Emotion (`@emotion/react`, `@emotion/styled`)**: Як рушій стилів для Material-UI.
+
+---
+
+## Ключові особливості
+
+* **Сучасний роутинг**: Використовує `createBrowserRouter` для визначення маршрутів.
+* **Розділення логіки**: Маршрути визначені в окремому файлі `Routes.jsx` для чистоти коду.
+* **Глобальний Navbar**: Компонент `Navbar.js` (`BasicMenu`) відображається на всіх сторінках.
+* **Інтеграція MUI та React Router**: Компоненти `<MenuItem>` з MUI використовуються для навігації за допомогою пропсів `component={Link}` та `to="/path"`.
+* **Стилізація**: Використання `sx` пропсу та компонента `<Box>` з MUI для швидкого та ефективного центрування та стилізації контенту.
+
+---
+
+## Як запустити проєкт локально
+
+Щоб отримати копію проєкту та запустити її на вашій локальній машині для розробки та тестування, виконайте ці прості кроки.
+
+### 1. Клонуйте репозиторій
+
+Спочатку клонуйте репозиторій з GitHub на свій комп'ютер:
+```bash
+git clone [https://посилання-на-ваш-репозиторій.git](https://посилання-на-ваш-репозиторій.git)
+cd назва-вашої-папки
+
+2. Встановіть залежності
+Встановіть усі необхідні пакети, перелічені у package.json:
+
+Bash
+
+npm install
+
+
+3. Запустіть сервер розробки
+Запустіть проєкт у режимі розробки за допомогою Vite:
+
+Bash
+
+npm run dev
+Після цього відкрийте http://localhost:5173 (або іншу адресу, вказану у вашому терміналі) у вашому браузері, щоб побачити проєкт.
